@@ -5,6 +5,7 @@
   ],
   "functions": {
     "api/interpret.py": { "maxDuration": 60 },
-    "api/ask.py": { "maxDuration": 60 }
+    "api/ask.py": { "maxDuration": 60 },
+    "api/qrng.py": { "maxDuration": 15 }
   }
 }

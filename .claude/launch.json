@@ -6,6 +6,12 @@
       "runtimeExecutable": "python3",
       "runtimeArgs": ["server.py"],
       "port": 8124
+    },
+    {
+      "name": "synchronicity",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8137", "--directory", "synchronicity"],
+      "port": 8137
     }
   ]
 }
